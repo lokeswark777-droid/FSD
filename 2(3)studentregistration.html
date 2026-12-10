@@ -1,0 +1,72 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration Form</title>
+</head>
+<body>
+<h1>Student Registration Form</h1>
+<form>
+<table border="1" cellspacing="0" cellpadding="10">
+<tr>
+<td>Full Name:</td>
+<td><input type="text" name="fullname" required></td>
+</tr>
+<tr>
+<td>Password:</td>
+<td><input type="password" name="password" required></td>
+</tr>
+<tr>
+<td>Age:</td>
+<td><input type="number" name="age" min="1" max="100"></td>
+</tr>
+<tr>
+<td>Date of Birth:</td>
+<td><input type="date" name="dob"></td>
+</tr>
+<tr>
+<td>Gender:</td>
+<td>
+<input type="radio" name="gender" value="Male"> Male
+<input type="radio" name="gender" value="Female"> Female
+<input type="radio" name="gender" value="Other"> Other
+</td>
+</tr>
+<tr>
+<td>Hobbies:</td>
+<td>
+<input type="checkbox" name="hobbies" value="Reading"> Reading
+<input type="checkbox" name="hobbies" value="Music"> Music
+<input type="checkbox" name="hobbies" value="Sports"> Sports
+</td>
+</tr>
+<tr>
+<td>Course:</td>
+<td>
+<select name="course">
+<option value="">Select Course</option>
+<option value="CSE">CSE</option>
+<option value="ECE">ECE</option>
+<option value="EEE">EEE</option>
+<option value="Mechanical">Mechanical</option>
+<option value="Civil">Civil</option>
+</select>
+</td>
+</tr>
+<tr>
+<td>Address:</td>
+<td>
+<textarea name="address" rows="4" cols="30"></textarea>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+</td>
+</tr>
+</table>
+</form>
+</body>
+</html>
+```
